@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="PrintCraft BD offers premium custom T-shirts, polo shirts, hoodies, jerseys, and corporate uniforms with modern printing services." />
+    <title>PrintCraft BD | Premium Custom Printing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="loader-ring"></div>
+    </div>
+
+    <header class="header" id="top">
+      <nav class="navbar container">
+        <a href="#home" class="logo">PrintCraft <span>BD</span></a>
+        <button class="nav-toggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#designer">Design</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="cart-btn" id="cartToggle"><i class="fa-solid fa-bag-shopping"></i><span id="cartCount">0</span></button>
+          <a class="btn btn-dark" href="#designer">Login</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-text reveal">
+            <p class="eyebrow">Premium Printing • Custom Apparel • Fast Delivery</p>
+            <h1>Design your perfect T-shirt with luxury printing.</h1>
+            <p>Create premium custom clothing for brands, teams, events, and personal style with modern print quality.</p>
+            <div class="hero-actions">
+              <a href="#designer" class="btn btn-primary">Start Designing</a>
+              <a href="#products" class="btn btn-outline">Shop Now</a>
+            </div>
+          </div>
+          <div class="hero-card reveal">
+            <div class="card-glass">
+              <h3>Featured Custom Order</h3>
+              <p>Upload your artwork and get a premium print-ready preview in minutes.</p>
+              <div class="mini-stats">
+                <div><strong>24h</strong><span>Quick Response</span></div>
+                <div><strong>500+</strong><span>Orders</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="counters section">
+        <div class="container counters-grid">
+          <div class="counter-card reveal"><strong data-target="1200">0</strong><span>Happy Customers</span></div>
+          <div class="counter-card reveal"><strong data-target="3500">0</strong><span>Completed Orders</span></div>
+          <div class="counter-card reveal"><strong data-target="8">0</strong><span>Years of Experience</span></div>
+          <div class="counter-card reveal"><strong data-target="20000">0</strong><span>Designs Printed</span></div>
+        </div>
+      </section>
+
+      <section class="section" id="products">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Our Collections</p>
+            <h2>Premium products crafted for every brand and lifestyle.</h2>
+          </div>
+
+          <div class="toolbar reveal">
+            <input type="text" id="searchInput" placeholder="Search products..." />
+            <div class="filter-group">
+              <button class="filter-btn active" data-filter="all">All</button>
+              <button class="filter-btn" data-filter="tshirt">T-Shirts</button>
+              <button class="filter-btn" data-filter="hoodie">Hoodies</button>
+              <button class="filter-btn" data-filter="polo">Polo</button>
+              <button class="filter-btn" data-filter="uniform">Uniform</button>
+            </div>
+          </div>
+
+          <div class="product-grid" id="productGrid">
+            <article class="product-card reveal" data-category="tshirt">
+              <div class="product-image"><img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80" alt="Round Neck T-Shirt" /></div>
+              <div class="product-info">
+                <div class="product-top">
+                  <h3>Round Neck T-Shirt</h3>
+                  <button class="icon-btn wishlist-btn" title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <p class="rating"><i class="fa-solid fa-star"></i> 4.9 · 120 reviews</p>
+                <div class="product-bottom">
+                  <span class="price">৳450</span>
+                  <button class="btn btn-small add-cart">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal" data-category="polo">
+              <div class="product-image"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80" alt="Polo Shirt" /></div>
+              <div class="product-info">
+                <div class="product-top">
+                  <h3>Polo Shirt</h3>
+                  <button class="icon-btn wishlist-btn" title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <p class="rating"><i class="fa-solid fa-star"></i> 4.8 · 95 reviews</p>
+                <div class="product-bottom">
+                  <span class="price">৳650</span>
+                  <button class="btn btn-small add-cart">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal" data-category="hoodie">
+              <div class="product-image"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80" alt="Hoodie" /></div>
+              <div class="product-info">
+                <div class="product-top">
+                  <h3>Hoodie</h3>
+                  <button class="icon-btn wishlist-btn" title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <p class="rating"><i class="fa-solid fa-star"></i> 4.7 · 84 reviews</p>
+                <div class="product-bottom">
+                  <span class="price">৳950</span>
+                  <button class="btn btn-small add-cart">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal" data-category="tshirt">
+              <div class="product-image"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Oversized T-Shirt" /></div>
+              <div class="product-info">
+                <div class="product-top">
+                  <h3>Oversized T-Shirt</h3>
+                  <button class="icon-btn wishlist-btn" title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <p class="rating"><i class="fa-solid fa-star"></i> 4.9 · 108 reviews</p>
+                <div class="product-bottom">
+                  <span class="price">৳580</span>
+                  <button class="btn btn-small add-cart">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal" data-category="uniform">
+              <div class="product-image"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="Corporate Uniform" /></div>
+              <div class="product-info">
+                <div class="product-top">
+                  <h3>Corporate Uniform</h3>
+                  <button class="icon-btn wishlist-btn" title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <p class="rating"><i class="fa-solid fa-star"></i> 4.8 · 76 reviews</p>
+                <div class="product-bottom">
+                  <span class="price">৳1250</span>
+                  <button class="btn btn-small add-cart">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal" data-category="tshirt">
+              <div class="product-image"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80" alt="Jersey" /></div>
+              <div class="product-info">
+                <div class="product-top">
+                  <h3>Jersey</h3>
+                  <button class="icon-btn wishlist-btn" title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <p class="rating"><i class="fa-solid fa-star"></i> 4.6 · 67 reviews</p>
+                <div class="product-bottom">
+                  <span class="price">৳1100</span>
+                  <button class="btn btn-small add-cart">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="designer">
+        <div class="container designer-grid">
+          <div class="designer-box reveal">
+            <p class="eyebrow">Design Your T-Shirt</p>
+            <h2>Build your custom look with live preview.</h2>
+            <form id="designForm" class="designer-form">
+              <label>Upload image<input type="file" id="imageUpload" accept="image/*" /></label>
+              <label>Custom text<input type="text" id="customText" placeholder="Enter your text" /></label>
+              <label>Text color<input type="color" id="textColor" value="#ffffff" /></label>
+              <label>Shirt color<select id="shirtColor"><option value="#111827">Black</option><option value="#ffffff">White</option><option value="#1d4ed8">Blue</option><option value="#991b1b">Maroon</option><option value="#4b5563">Grey</option></select></label>
+              <label>Size<select id="size"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select></label>
+              <label>Quantity<input type="number" id="quantity" min="1" max="100" value="1" /></label>
+              <button class="btn btn-primary" type="submit">Create Design</button>
+            </form>
+          </div>
+
+          <div class="designer-box reveal">
+            <div class="preview-card">
+              <img id="previewImage" src="" alt="Preview" />
+              <div class="shirt-preview" id="shirtPreview">
+                <span id="previewText">Your Design</span>
+              </div>
+              <div class="preview-info">
+                <p><strong>Size:</strong> <span id="previewSize">M</span></p>
+                <p><strong>Quantity:</strong> <span id="previewQuantity">1</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="pricing">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Pricing</p>
+            <h2>Transparent pricing for premium prints.</h2>
+          </div>
+          <div class="price-calc reveal">
+            <div class="calc-card">
+              <label>Product<select id="productSelect"><option value="450">Round Neck T-Shirt - ৳450</option><option value="650">Polo Shirt - ৳650</option><option value="950">Hoodie - ৳950</option><option value="1100">Jersey - ৳1100</option></select></label>
+              <label>Quantity<input type="number" id="calcQty" min="1" value="1" /></label>
+              <label>Printing Option<select id="printOption"><option value="0">Standard Print</option><option value="100">Premium Print +৳100</option><option value="200">Embroidery +৳200</option></select></label>
+            </div>
+            <div class="calc-card result-card">
+              <h3>Order Summary</h3>
+              <p>Subtotal: <span id="subtotal">৳450</span></p>
+              <p>Printing: <span id="printCost">৳0</span></p>
+              <p>Total: <span id="total">৳450</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="gallery">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Gallery</p>
+            <h2>Real prints, clean finish, bold impact.</h2>
+          </div>
+          <div class="gallery-grid">
+            <div class="gallery-card reveal"><img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80" alt="Gallery 1" /></div>
+            <div class="gallery-card reveal"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" alt="Gallery 2" /></div>
+            <div class="gallery-card reveal"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80" alt="Gallery 3" /></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Customer Reviews</p>
+            <h2>Trusted by brands, teams, and creators.</h2>
+          </div>
+          <div class="review-slider reveal">
+            <div class="review-card active">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80" alt="Customer" />
+              <p>“The quality was outstanding and the delivery was super fast.”</p>
+              <div class="stars">★★★★★</div>
+              <h4>Sarah Ahmed</h4>
+            </div>
+            <div class="review-card">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80" alt="Customer" />
+              <p>“Professional service and beautiful finishing. Highly recommended.”</p>
+              <div class="stars">★★★★★</div>
+              <h4>Rafiq Hasan</h4>
+            </div>
+            <div class="review-card">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80" alt="Customer" />
+              <p>“Best custom printing experience we’ve had in Bangladesh.”</p>
+              <div class="stars">★★★★★</div>
+              <h4>Nadia Islam</h4>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="faq">
+        <div class="container faq-container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">FAQ</p>
+            <h2>Everything you need to know.</h2>
+          </div>
+          <div class="faq-list">
+            <div class="faq-item reveal">
+              <button class="faq-question">What is your minimum order?<i class="fa-solid fa-plus"></i></button>
+              <div class="faq-answer"><p>We support both small and bulk orders with flexible pricing.</p></div>
+            </div>
+            <div class="faq-item reveal">
+              <button class="faq-question">Can I upload my own design?<i class="fa-solid fa-plus"></i></button>
+              <div class="faq-answer"><p>Absolutely. You can upload your custom image and text.</p></div>
+            </div>
+            <div class="faq-item reveal">
+              <button class="faq-question">How long does delivery take?<i class="fa-solid fa-plus"></i></button>
+              <div class="faq-answer"><p>Typically we deliver within 3–7 working days depending on order size.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section newsletter-section">
+        <div class="container newsletter-card reveal">
+          <h3>Subscribe to our newsletter</h3>
+          <p>Receive discounts, updates, and new designs first.</p>
+          <form id="newsletterForm" class="newsletter-form">
+            <input type="email" id="newsletterEmail" placeholder="Enter your email" required />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+          <p id="newsletterMsg" class="newsletter-message"></p>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-card reveal">
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s create something bold together.</h2>
+            <p>Reach out for custom orders, collaborations, or bulk printing requests.</p>
+            <ul class="contact-list">
+              <li><i class="fa-brands fa-whatsapp"></i><a href="https://wa.me/8801961250123">+880 1961 250123</a></li>
+              <li><i class="fa-solid fa-envelope"></i><a href="mailto:sumonmostofa31@gmail.com">sumonmostofa31@gmail.com</a></li>
+              <li><i class="fa-brands fa-facebook"></i><a href="https://facebook.com" target="_blank">Facebook</a></li>
+              <li><i class="fa-brands fa-instagram"></i><a href="https://instagram.com" target="_blank">Instagram</a></li>
+            </ul>
+          </div>
+          <div class="contact-card reveal">
+            <form class="contact-form">
+              <input type="text" placeholder="Your Name" />
+              <input type="email" placeholder="Your Email" />
+              <textarea rows="4" placeholder="Your Message"></textarea>
+              <button class="btn btn-primary" type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="chat-widget" id="chatWidget">
+      <div class="chat-header">
+        <div>
+          <strong>PrintCraft AI</strong>
+          <p>Customer assistant</p>
+        </div>
+        <button class="chat-close" id="chatClose" aria-label="Close chat"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="message bot">Hello! I’m PrintCraft AI. I can help with prices, custom designs, and ordering. Ask me anything.</div>
+      </div>
+      <div class="quick-replies">
+        <button class="reply-btn" data-answer="What are your prices?">Prices</button>
+        <button class="reply-btn" data-answer="Can I upload my own design?">Design Help</button>
+        <button class="reply-btn" data-answer="How can I contact you?">Contact</button>
+        <button class="reply-btn" data-answer="Do you print bulk orders?">Bulk Orders</button>
+        <button class="reply-btn" data-answer="Can I order custom t-shirts for my team?">Team Orders</button>
+        <button class="reply-btn" data-answer="What is your delivery time?">Delivery Time</button>
+      </div>
+      <form class="chat-input-area" id="chatForm">
+        <input id="chatInput" placeholder="Type your question..." />
+        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+    <div class="floating-chat" id="chatButton"><i class="fa-solid fa-comments"></i></div>
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <aside class="cart-drawer" id="cartDrawer">
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <button id="closeCart" class="icon-btn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-total">
+        <strong>Total: </strong><span id="cartTotal">৳0</span>
+      </div>
+    </aside>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a href="#home" class="logo">PrintCraft <span>BD</span></a>
+          <p>Luxury printing and premium custom apparel for modern brands and personal style.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#designer">Design</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li>Custom T-Shirts</li>
+            <li>Polo Shirts</li>
+            <li>Hoodies</li>
+            <li>Corporate Uniforms</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>Chuadanga, Bangladesh</li>
+            <li>+880 1961 250123</li>
+            <li>sumonmostofa31@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
